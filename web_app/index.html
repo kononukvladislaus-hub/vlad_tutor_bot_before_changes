@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <title>Нарешка</title>
+    <style>
+      html, body {
+        margin: 0;
+        min-height: 100%;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      html[data-theme='dark'], html:not([data-theme]) {
+        background: #151518;
+        color: #e8e8ed;
+      }
+      html[data-theme='light'] {
+        background: #ffffff;
+        color: #1e1b2e;
+      }
+    </style>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('tutor-webapp-theme');
+          if (theme !== 'light' && theme !== 'dark') theme = 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+          document.documentElement.style.colorScheme = theme;
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+    <script>
+      (function () {
+        var ua = navigator.userAgent || '';
+        if (/TelegramDesktop/i.test(ua)) {
+          document.documentElement.setAttribute('data-tg-desktop-blocked', '1');
+          document.write(
+            '<div style="color:#fff;padding:24px;text-align:center;max-width:28rem;margin:20vh auto 0;">' +
+              '<h2 style="font-size:1.25rem;margin:0 0 12px;">Откройте мини-приложение с телефона</h2>' +
+              '<p style="opacity:0.7;margin:0;line-height:1.5;">Telegram Desktop WebView не поддерживает текущую версию интерфейса. Используйте мобильный Telegram или обычный браузер.</p>' +
+            '</div>'
+          );
+          throw new Error('Telegram Desktop WebView crashed prevention');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      (function () {
+        if (document.documentElement.getAttribute('data-tg-desktop-blocked') === '1') {
+          return;
+        }
+        // Неблокирующая загрузка SDK; приложение ждёт initData через waitForTelegramInitData.
+        var s = document.createElement('script');
+        s.src = 'https://telegram.org/js/telegram-web-app.js';
+        s.async = true;
+        s.onload = function () {
+          try {
+            if (window.Telegram && window.Telegram.WebApp) {
+              window.dispatchEvent(new Event('telegram-webapp-ready'));
+            }
+          } catch (e) {}
+        };
+        s.onerror = function () {
+          console.warn('Telegram WebApp script failed to load');
+        };
+        document.head.appendChild(s);
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,17 @@
+# Виртуальное окружение Python
+.venv/
+__pycache__/
+*.pyc
+
+# Конфиденциальные данные и базы
+.env
+bot.db
+scripts/.demo_hi_vlados_manifest.json
+
+# Скачанные медиафайлы ФИПИ (чтобы не забивать git)
+web_app/public/fipi_media/
+static/media/
+
+# Зависимости Node.js
+web_app/node_modules/
+web_app/dist/

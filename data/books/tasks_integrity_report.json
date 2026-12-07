@@ -1,0 +1,4307 @@
+{
+  "generated_at": "2026-08-09T11:15:48.897209+00:00",
+  "stats": {
+    "json_tasks": 2928,
+    "db_tasks": 2928,
+    "reference_keys": 1996,
+    "findings_total": 259,
+    "errors": 10,
+    "warnings": 137,
+    "infos": 112
+  },
+  "findings": [
+    {
+      "severity": "error",
+      "category": "answer_mismatch_vs_keys",
+      "source": "json",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 28,
+      "task_number": 24,
+      "task_id": null,
+      "json_path": "books/demidova_2026_v28.json",
+      "message": "Ответ json='1,9·10^5 кПа' ≠ ключ='1,9·10^5' (task_number=24)",
+      "details": {
+        "stored": "1,9·10^5 кПа",
+        "reference": "1,9·10^5",
+        "task_number": 24
+      }
+    },
+    {
+      "severity": "error",
+      "category": "answer_mismatch_vs_keys",
+      "source": "json",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 4,
+      "task_number": 15,
+      "task_id": null,
+      "json_path": "books/yashchenko_2026_v3_v6.json",
+      "message": "Ответ json='$(-\\\\infty; -2); \\\\left[2 + \\\\dfrac{\\\\sqrt{2}}{4}; +\\\\infty\\\\right)$' ≠ ключ='$(-\\\\infty; -2); [2+\\\\dfrac{\\\\sqrt{2}}{4}; +\\\\infty)$' (task_number=15)",
+      "details": {
+        "stored": "$(-\\infty; -2); \\left[2 + \\dfrac{\\sqrt{2}}{4}; +\\infty\\right)$",
+        "reference": "$(-\\infty; -2); [2+\\dfrac{\\sqrt{2}}{4}; +\\infty)$",
+        "task_number": 15
+      }
+    },
+    {
+      "severity": "error",
+      "category": "answer_mismatch_vs_keys",
+      "source": "json",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 4,
+      "task_number": 18,
+      "task_id": null,
+      "json_path": "books/yashchenko_2026_v3_v6.json",
+      "message": "Ответ json='$\\\\left(-3; \\\\dfrac{-5-\\\\sqrt{13}}{6}\\\\right) \\\\cup \\\\left(\\\\dfrac{-5+\\\\sqrt{13}}{6}; 0\\\\right)$' ≠ ключ='$(-3; \\\\dfrac{-5-\\\\sqrt{13}}{6}) \\\\cup (\\\\dfrac{-5+\\\\sqrt{13}}{6}; 0)$' (task_number=18)",
+      "details": {
+        "stored": "$\\left(-3; \\dfrac{-5-\\sqrt{13}}{6}\\right) \\cup \\left(\\dfrac{-5+\\sqrt{13}}{6}; 0\\right)$",
+        "reference": "$(-3; \\dfrac{-5-\\sqrt{13}}{6}) \\cup (\\dfrac{-5+\\sqrt{13}}{6}; 0)$",
+        "task_number": 18
+      }
+    },
+    {
+      "severity": "error",
+      "category": "answer_mismatch_vs_keys",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 28,
+      "task_number": 24,
+      "task_id": 733,
+      "json_path": null,
+      "message": "Ответ db='1,9·10^5 кПа' ≠ ключ='1,9·10^5' (task_number=24)",
+      "details": {
+        "stored": "1,9·10^5 кПа",
+        "reference": "1,9·10^5",
+        "task_number": 24
+      }
+    },
+    {
+      "severity": "error",
+      "category": "answer_mismatch_vs_keys",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 4,
+      "task_number": 15,
+      "task_id": 1633,
+      "json_path": null,
+      "message": "Ответ db='$(-\\\\infty; -2); \\\\left[2 + \\\\dfrac{\\\\sqrt{2}}{4}; +\\\\infty\\\\right)$' ≠ ключ='$(-\\\\infty; -2); [2+\\\\dfrac{\\\\sqrt{2}}{4}; +\\\\infty)$' (task_number=15)",
+      "details": {
+        "stored": "$(-\\infty; -2); \\left[2 + \\dfrac{\\sqrt{2}}{4}; +\\infty\\right)$",
+        "reference": "$(-\\infty; -2); [2+\\dfrac{\\sqrt{2}}{4}; +\\infty)$",
+        "task_number": 15
+      }
+    },
+    {
+      "severity": "error",
+      "category": "answer_mismatch_vs_keys",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 4,
+      "task_number": 18,
+      "task_id": 1636,
+      "json_path": null,
+      "message": "Ответ db='$\\\\left(-3; \\\\dfrac{-5-\\\\sqrt{13}}{6}\\\\right) \\\\cup \\\\left(\\\\dfrac{-5+\\\\sqrt{13}}{6}; 0\\\\right)$' ≠ ключ='$(-3; \\\\dfrac{-5-\\\\sqrt{13}}{6}) \\\\cup (\\\\dfrac{-5+\\\\sqrt{13}}{6}; 0)$' (task_number=18)",
+      "details": {
+        "stored": "$\\left(-3; \\dfrac{-5-\\sqrt{13}}{6}\\right) \\cup \\left(\\dfrac{-5+\\sqrt{13}}{6}; 0\\right)$",
+        "reference": "$(-3; \\dfrac{-5-\\sqrt{13}}{6}) \\cup (\\dfrac{-5+\\sqrt{13}}{6}; 0)$",
+        "task_number": 18
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "text_json_vs_db",
+      "source": "cross",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 1,
+      "task_number": 2,
+      "task_id": 3,
+      "json_path": "books/demidova_2026_v1.json",
+      "message": "Текст условия в JSON и БД расходится",
+      "details": {
+        "json_preview": "В инерциальной системе отсчёта сила $\\vec{F}$ сообщает телу массой $m$ ускорение $\\vec{a}$. Во сколько раз нужно увеличить массу тела, чтобы вдвое большая сила…",
+        "db_preview": "В инерциальной системе отсчёта сила $F$ сообщает телу массой $m$ ускорение $a$. Во сколько раз нужно увеличить массу тела, чтобы вдвое большая сила сообщала ем…"
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "text_json_vs_db",
+      "source": "cross",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 12,
+      "task_number": 6,
+      "task_id": 299,
+      "json_path": "books/demidova_2026_v12.json",
+      "message": "Текст условия в JSON и БД расходится",
+      "details": {
+        "json_preview": "В момент $t = 0$ камень бросают с начальной скоростью $\\vec{v}_0$ под углом $\\alpha$ к горизонту с некоторой высоты $h$ (см. рисунок). Графики А и Б представля…",
+        "db_preview": "В момент $t = 0$ камень бросают с начальной скоростью $v_0$ под углом $\\alpha$ к горизонту с некоторой высоты $h$ (см. рисунок). Графики А и Б представляют соб…"
+      }
+    },
+    {
+      "severity": "error",
+      "category": "duplicate_conditions",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 13,
+      "task_number": 22,
+      "task_id": null,
+      "json_path": null,
+      "message": "Одинаковые/почти одинаковые условия у заданий [22, 23, 24, 26]",
+      "details": {
+        "task_numbers": [
+          22,
+          23,
+          24,
+          26
+        ],
+        "preview": "Задача 22. Текст см. demidova_2025.pdf, вариант 13."
+      }
+    },
+    {
+      "severity": "error",
+      "category": "duplicate_conditions",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 14,
+      "task_number": 23,
+      "task_id": null,
+      "json_path": null,
+      "message": "Одинаковые/почти одинаковые условия у заданий [23, 24, 26]",
+      "details": {
+        "task_numbers": [
+          23,
+          24,
+          26
+        ],
+        "preview": "Задача 23. Текст см. demidova_2025.pdf, вариант 14. ![график](/media/books/demidova/2025/v14_23.png)"
+      }
+    },
+    {
+      "severity": "error",
+      "category": "duplicate_conditions",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 22,
+      "task_id": null,
+      "json_path": null,
+      "message": "Одинаковые/почти одинаковые условия у заданий [22, 23, 26]",
+      "details": {
+        "task_numbers": [
+          22,
+          23,
+          26
+        ],
+        "preview": "Задача 22. Текст см. demidova_2025.pdf, вариант 15."
+      }
+    },
+    {
+      "severity": "error",
+      "category": "duplicate_conditions",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 6,
+      "task_number": 21,
+      "task_id": null,
+      "json_path": null,
+      "message": "Одинаковые/почти одинаковые условия у заданий [21, 26]",
+      "details": {
+        "task_numbers": [
+          21,
+          26
+        ],
+        "preview": "Электрическая цепь состоит из источника ЭДС, двух резисторов сопротивлениями $R_1$ и $R_2$, двух идеальных диодов (сопротивление диода при прямом включении рав…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 1,
+      "task_number": 9,
+      "task_id": 795,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 2), (2, 1), (3, 1), (4, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 10,
+      "task_number": 14,
+      "task_id": 1034,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 11,
+      "task_number": 5,
+      "task_id": 1051,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 11,
+      "task_number": 18,
+      "task_id": 1064,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) При вынужденных механических к…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 11,
+      "task_number": 18,
+      "task_id": 1064,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 12,
+      "task_number": 5,
+      "task_id": 1077,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 12,
+      "task_number": 18,
+      "task_id": 1090,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) При вынужденных механических к…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 12,
+      "task_number": 18,
+      "task_id": 1090,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 13,
+      "task_number": 9,
+      "task_id": 1107,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(3, 2)]",
+      "details": {
+        "map": [
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 13,
+      "task_number": 21,
+      "task_id": 1119,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Лёгкая ните ЩОИНА:НННАЯ грузу массой m 0,6 кг перекинута через идсальный неподвижный блок К правому копцу ЕЧР приложена Пастпятнанл ГИ Пъ Левая часть нитн верт…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 13,
+      "task_number": 25,
+      "task_id": 1123,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "конденсатора иидеального колебятельного контура при свободных злектромаГннтных колеба этом контуре 28,3 28,3 28,3 28 ; 28,3 Вычислите ~тнu данным макснмальную …"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 14,
+      "task_number": 9,
+      "task_id": 1133,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(3, 2)]",
+      "details": {
+        "map": [
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 14,
+      "task_number": 21,
+      "task_id": 1145,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Лёгкая нить привязанная грулу мяссой m 0,3 кг перекинута через идеальный неподвижный блок К прапому концу нити приложена постоянняая наLн ЛЛеняя ияегь нитн неш…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 14,
+      "task_number": 22,
+      "task_id": 1146,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "линдрическом сосуде площадью поперечного сечения S 5 см? ПОД подвижныч порптнем ияссой M = лежащин нёр рузом массой 0,5 кг находится воздух при комнатной темпе…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 14,
+      "task_number": 25,
+      "task_id": 1149,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "конденсатора равня 405 пФ ёмкость В вертикальном цилиндрическом сосуде площадью поперечного сечения S 5 см? ПОД подвижныч порптнем ияссой M = лежащин нёр рузом…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 9,
+      "task_id": 1159,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (3, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 18,
+      "task_id": 1168,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) Давление столба жидкости на дн…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 18,
+      "task_id": 1168,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 21,
+      "task_id": 1171,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Плоский поядушный конденсятор подключили к источнику постэяннагг папряеиня зярядилн; затем отключнли источннка После этого пространстно между 1]НРЧНН #золноннн…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 24,
+      "task_id": 1174,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "одноятомный идеяльный газ пернонячяльнам rncтаfнин паршеи Покаштен нысата опиряясь ныступы ппутренней стороне стснок цилиндря (см; рисунок Давленис Рнс; Рис га…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 25,
+      "task_id": 1175,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "конденсатором? Ответ поясните укялап какнс филнчсскис закономерности Вы использонали для объяспсния; Полнос правильнос решeнue кажаой забач Должно содержаmъ na…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 16,
+      "task_number": 9,
+      "task_id": 1185,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (3, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 16,
+      "task_number": 18,
+      "task_id": 1194,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) Давление столба жидкости на дн…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 16,
+      "task_number": 18,
+      "task_id": 1194,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 17,
+      "task_number": 14,
+      "task_id": 1216,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 18,
+      "task_number": 14,
+      "task_id": 1242,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 19,
+      "task_number": 9,
+      "task_id": 1263,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "При изучении явления теплообмена герметичный теплоизолированный сосуд с одноатомным идеальным газом разделили неподвижной перегородкой, способной проводить теп…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 19,
+      "task_number": 9,
+      "task_id": 1263,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 4,
+      "task_id": 816,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 5,
+      "task_id": 817,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "1иачмаичсчнл 1uun ноuuцных колсоании 2 Гц отклонили на небольшой угол от положения равновесия в положение и отпустили иа состояния покоя (см: рисунок): Из прив…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 6,
+      "task_id": 818,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "UHuvaiv чaiaлоцон nupuuroiu U0 углом горизонту некоторой высоты (см. рисунок): Графики Б представляют собой зависимости физических величин, характеризующих дви…"
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 9,
+      "task_id": 821,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 1), (3, 2), (5, 2)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 9,
+      "task_id": 821,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 1), (3, 2), (5, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 17,
+      "task_id": 829,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "17 о0 врсмн лаvvнaторнон pauurыi учсники пчучаю1 занисимосгь максимольнон кинетической энергии фотоэлектронов, вылетающих фотокатода, ОТ длины волны падающего …"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 21,
+      "task_id": 833,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Горизонтальный сосуд разделён на дпе части подпижным поршнем , который мnЧы свободно пныемещятьея без трення Правая цагтр сагудя щ]]JLНРНН нозДвам герметично з…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 23,
+      "task_id": 835,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Положительно ЗЧЫ#ЖАННЧН цяLнця массой m = 1,6 .10-25 кг зарядом 4,8.10 дпижстся окружности перпендикулярно линням индукции однородного мягннтного поля угловой …"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 24,
+      "task_id": 836,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Идеальный одноатомный газ колнчеся ве ма_ть участке нтатериичгеен ншн Ня участке 2 3 нзохорно нягрелн ПОпыент его давление рязя (см: рисунок): Какое колнчество…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 25,
+      "task_id": 837,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "До ЧНЕЫIКНННН КлЮЧН электрической Щепн , нзображённой схеме (сa = рисупок); ндеальный вольтметр показывал напряжение 9 В После замыкания ключа идеальный ямперм…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 26,
+      "task_id": 838,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "тележку толкнуть влево оня двнжется ускореннем м /c? '5mли же тележку толкнуть вправо онн движстся рчвнаммона Найдите мяссу грузикя нитн, если масса ТРЛЕ;Ккн 4…"
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 20,
+      "task_number": 9,
+      "task_id": 1289,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "При изучении явления теплообмена герметичный теплоизолированный сосуд с одноатомным идеальным газом разделили неподвижной перегородкой, способной проводить теп…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 20,
+      "task_number": 9,
+      "task_id": 1289,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 21,
+      "task_number": 9,
+      "task_id": 1315,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "В цилиндрическом сосуде с подвижным поршнем находятся водяной пар и капля воды. С паром происходит процесс $a \\to b \\to c$ при постоянной температуре. На рисун…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 21,
+      "task_number": 9,
+      "task_id": 1315,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 21,
+      "task_number": 18,
+      "task_id": 1324,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) Сила трения скольжения являетс…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 21,
+      "task_number": 18,
+      "task_id": 1324,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 22,
+      "task_number": 9,
+      "task_id": 1341,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "В цилиндрическом сосуде, закрытом подвижным поршнем, находится водяной пар и капля воды. С паром в сосуде при постоянной температуре происходит процесс $a \\to …"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 22,
+      "task_number": 9,
+      "task_id": 1341,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 23,
+      "task_number": 18,
+      "task_id": 1376,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) При равноускоренном движении у…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 23,
+      "task_number": 18,
+      "task_id": 1376,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 24,
+      "task_number": 18,
+      "task_id": 1402,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) При равноускоренном движении с…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 24,
+      "task_number": 18,
+      "task_id": 1402,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 25,
+      "task_number": 9,
+      "task_id": 1419,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "На рисунке показаны два процесса, проведённые с одним и тем же количеством газообразного неона ($p$ — давление неона; $V$ — его объём). Из приведённого ниже сп…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 25,
+      "task_number": 9,
+      "task_id": 1419,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 26,
+      "task_number": 9,
+      "task_id": 1445,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "На рисунке показаны два процесса, проведённые с одним и тем же количеством газообразного гелия ($p$ — давление гелия; $V$ — его объём). Из приведённого ниже сп…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 26,
+      "task_number": 9,
+      "task_id": 1445,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 27,
+      "task_number": 9,
+      "task_id": 1471,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "На рисунке показан график циклического процесса, проведённого с одноатомным идеальным газом, в координатах $V$–$T$, где $V$ — объём газа, $T$ — абсолютная темп…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 27,
+      "task_number": 9,
+      "task_id": 1471,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 28,
+      "task_number": 9,
+      "task_id": 1497,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "На рисунке показан график циклического процесса, проведённого с одноатомным идеальным газом, в координатах $V$–$T$, где $V$ — объём газа, $T$ — абсолютная темп…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 28,
+      "task_number": 9,
+      "task_id": 1497,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 29,
+      "task_number": 9,
+      "task_id": 1523,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Идеальный газ переводят из состояния $1$ в состояние $3$ так, как показано на графике зависимости давления газа $p$ от объёма $V$. Масса газа в процессе не изм…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 29,
+      "task_number": 9,
+      "task_id": 1523,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 3,
+      "task_number": 14,
+      "task_id": 852,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 3,
+      "task_number": 17,
+      "task_id": 855,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 30,
+      "task_number": 9,
+      "task_id": 1549,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Идеальный газ переводят из состояния $1$ в состояние $3$ так, как показано на графике зависимости давления газа $p$ от объёма $V$. Масса газа в процессе не изм…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 30,
+      "task_number": 9,
+      "task_id": 1549,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 30,
+      "task_number": 14,
+      "task_id": 1554,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 4,
+      "task_number": 14,
+      "task_id": 878,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 4,
+      "task_number": 17,
+      "task_id": 881,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 5,
+      "task_number": 9,
+      "task_id": 899,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 2), (2, 1), (3, 2), (4, 1)]",
+      "details": {
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 5,
+      "task_number": 18,
+      "task_id": 908,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 5,
+      "task_number": 26,
+      "task_id": 916,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Пластилиновый шарик момент t= бросяют горизонтяльной понерхности Зсмли пачяльнан скоростью 12 м c под углом 60а горнзонту Одновременно некоторой 'ы [мРЕ | ПаЛ …"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 6,
+      "task_number": 2,
+      "task_id": 918,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "Ученик исследовал зависимость модуля силы трения скольжения Fтр, действующей на брусок, движущийся по горизонтальной поверхности, от его массы m. В таблице при…"
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 6,
+      "task_number": 9,
+      "task_id": 925,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 2), (4, 1)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 6,
+      "task_number": 9,
+      "task_id": 925,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 2), (3, 2), (4, 1)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 6,
+      "task_number": 18,
+      "task_id": 934,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 6,
+      "task_number": 22,
+      "task_id": 938,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "рисунке показана покоящанся система тел; састоншя Неполнижног блокя перекинутой череа пего лёгкой нерастяжимой питью, копцям которой привязаны груз массой 0,8 …"
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 7,
+      "task_number": 9,
+      "task_id": 951,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 1), (3, 2), (4, 2)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 7,
+      "task_number": 9,
+      "task_id": 951,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 1), (3, 2), (4, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 7,
+      "task_number": 16,
+      "task_id": 958,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 7,
+      "task_number": 18,
+      "task_id": 960,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 8,
+      "task_number": 9,
+      "task_id": 977,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 8,
+      "task_number": 9,
+      "task_id": 977,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 8,
+      "task_number": 16,
+      "task_id": 984,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 8,
+      "task_number": 18,
+      "task_id": 986,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2025,
+      "variant": 9,
+      "task_number": 14,
+      "task_id": 1008,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 1,
+      "task_number": 9,
+      "task_id": 19,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 1,
+      "task_number": 9,
+      "task_id": 19,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2), (5, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 1,
+      "task_number": 14,
+      "task_id": 24,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 11,
+      "task_number": 9,
+      "task_id": 276,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 2), (2, 1), (3, 1), (4, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 12,
+      "task_number": 9,
+      "task_id": 302,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "На рисунке показаны два процесса, проведённых с одним и тем же количеством газообразного аргона ($V$ — объём аргона; $T$ — его абсолютная температура). Из прив…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 12,
+      "task_number": 9,
+      "task_id": 302,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 13,
+      "task_number": 14,
+      "task_id": 333,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 13,
+      "task_number": 17,
+      "task_id": 336,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 13,
+      "task_number": 24,
+      "task_id": 343,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 14,
+      "task_number": 14,
+      "task_id": 359,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 14,
+      "task_number": 17,
+      "task_id": 362,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 14,
+      "task_number": 24,
+      "task_id": 369,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 15,
+      "task_number": 9,
+      "task_id": 380,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 2), (2, 1), (3, 2), (4, 1)]",
+      "details": {
+        "map": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 15,
+      "task_number": 18,
+      "task_id": 389,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 16,
+      "task_number": 9,
+      "task_id": 406,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 2), (4, 1)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 16,
+      "task_number": 9,
+      "task_id": 406,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 2), (3, 2), (4, 1)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 16,
+      "task_number": 18,
+      "task_id": 415,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 17,
+      "task_number": 9,
+      "task_id": 432,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 1), (3, 2), (4, 2)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 17,
+      "task_number": 9,
+      "task_id": 432,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 1), (3, 2), (4, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 17,
+      "task_number": 16,
+      "task_id": 439,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 17,
+      "task_number": 18,
+      "task_id": 441,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 18,
+      "task_number": 9,
+      "task_id": 458,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 18,
+      "task_number": 9,
+      "task_id": 458,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 18,
+      "task_number": 16,
+      "task_id": 465,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 18,
+      "task_number": 18,
+      "task_id": 467,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 19,
+      "task_number": 14,
+      "task_id": 489,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 20,
+      "task_number": 14,
+      "task_id": 515,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 21,
+      "task_number": 5,
+      "task_id": 532,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 21,
+      "task_number": 18,
+      "task_id": 545,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) При вынужденных механических к…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 21,
+      "task_number": 18,
+      "task_id": 545,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 22,
+      "task_number": 5,
+      "task_id": 558,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 22,
+      "task_number": 18,
+      "task_id": 571,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) При вынужденных механических к…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 22,
+      "task_number": 18,
+      "task_id": 571,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 23,
+      "task_number": 9,
+      "task_id": 588,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(3, 2)]",
+      "details": {
+        "map": [
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 24,
+      "task_number": 9,
+      "task_id": 614,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(3, 2)]",
+      "details": {
+        "map": [
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 25,
+      "task_number": 9,
+      "task_id": 640,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (3, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 25,
+      "task_number": 18,
+      "task_id": 649,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) Давление столба жидкости на дн…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 25,
+      "task_number": 18,
+      "task_id": 649,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 26,
+      "task_number": 9,
+      "task_id": 666,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (3, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 26,
+      "task_number": 18,
+      "task_id": 675,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Выберите все верные утверждения о физических явлениях, величинах и закономерностях. Запишите цифры, под которыми они указаны. 1) Давление столба жидкости на дн…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 26,
+      "task_number": 18,
+      "task_id": 675,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 27,
+      "task_number": 14,
+      "task_id": 697,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 28,
+      "task_number": 14,
+      "task_id": 723,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 6,
+      "task_id": 741,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": ",иvy uvuiaua т,афи зqьиснмuciи nоорднина cuia j движущегося вдоль оси Or, от времени t (парабола): Графики и Б представляют собой зависимости физических величи…"
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 9,
+      "task_id": 744,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "Три мусорных ведра с теплонепроницаемым термоизолированным сосудом, заполненным одноатомным идеальным газом, разделили неподвижной перегородкой, способной пров…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 9,
+      "task_id": 744,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 10,
+      "task_id": 745,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "одип Uдuuатvнно нцсау цач тPyc пнvцсссс 1-2-3, график которого изображён на рисунке в координатах p-V, где p давление газа; объём газа. Как изменяются абсолютн…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 15,
+      "task_id": 750,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "и1 дерсьлпного долгаца а от медного кольца Ng 2 отодьнгчюот тUvныи noJItч щолzччвоцо Marnuira; северный полюс такого же магнита (см. рисунок) 14 Ng 1 Ng 2 S Из…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "glued_tokens",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 17,
+      "task_id": 752,
+      "json_path": null,
+      "message": "Возможно склеенные токены (кириллица/латиница или регистр)",
+      "details": {
+        "preview": "щщдно щ1ацалы 78 1 щчытыьаот U рачцq; п,и ато uuраотоuи 7оv зн химического элемента Ах. Определите заряд Z (в единицах элементарного заряда) ядра X Ответ:"
+      }
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 30,
+      "task_number": 9,
+      "task_id": 770,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "При изучении явления теплообмена герметичный теплоизолированный сосуд с одноатомным идеальным газом разделили неподвижной перегородкой, способной проводить теп…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 30,
+      "task_number": 9,
+      "task_id": 770,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_vs_pdf_pattern",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 2,
+      "task_number": 9,
+      "task_id": 42,
+      "json_path": null,
+      "message": "Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.",
+      "details": {
+        "current": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "expected_pdf_pattern": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 2,
+      "task_number": 9,
+      "task_id": 42,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2), (5, 2)]",
+      "details": {
+        "map": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            5,
+            2
+          ]
+        ],
+        "processes_used": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 2,
+      "task_number": 14,
+      "task_id": 47,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 3,
+      "task_number": 9,
+      "task_id": 68,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(2, 3), (5, 4)]",
+      "details": {
+        "map": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "processes_used": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 3,
+      "task_number": 14,
+      "task_id": 73,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 3,
+      "task_number": 18,
+      "task_id": 77,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_map",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 4,
+      "task_number": 9,
+      "task_id": 94,
+      "json_path": null,
+      "message": "Карта пунктов→процессов: [(2, 3), (5, 4)]",
+      "details": {
+        "map": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            4
+          ]
+        ],
+        "processes_used": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 4,
+      "task_number": 14,
+      "task_id": 99,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 4,
+      "task_number": 18,
+      "task_id": 103,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 7,
+      "task_number": 9,
+      "task_id": 172,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "На рисунке показан график циклического процесса, проведённого с одноатомным идеальным газом в координатах $V-T$, где $V$ — объём, $T$ — абсолютная температура …"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 7,
+      "task_number": 9,
+      "task_id": 172,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 7,
+      "task_number": 14,
+      "task_id": 177,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 7,
+      "task_number": 18,
+      "task_id": 181,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "process_index_missing",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 9,
+      "task_id": 198,
+      "json_path": null,
+      "message": "Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)",
+      "details": {
+        "preview": "На рисунке показан график циклического процесса, проведённого с одноатомным идеальным газом, в координатах $V-T$, где $V$ — объём, $T$ — абсолютная температура…"
+      }
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 9,
+      "task_id": 198,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 14,
+      "task_id": 203,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "demidova",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 18,
+      "task_id": 207,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 11,
+      "task_number": 13,
+      "task_id": 2447,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 12,
+      "task_number": 13,
+      "task_id": 2466,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 13,
+      "task_number": 12,
+      "task_id": 2484,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 13,
+      "task_number": 13,
+      "task_id": 2485,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 14,
+      "task_number": 12,
+      "task_id": 2503,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 14,
+      "task_number": 13,
+      "task_id": 2504,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 13,
+      "task_id": 2523,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 15,
+      "task_number": 18,
+      "task_id": 2528,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 16,
+      "task_number": 13,
+      "task_id": 2542,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 16,
+      "task_number": 18,
+      "task_id": 2547,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 17,
+      "task_number": 12,
+      "task_id": 2560,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 18,
+      "task_number": 12,
+      "task_id": 2579,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 19,
+      "task_number": 12,
+      "task_id": 2598,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 19,
+      "task_number": 13,
+      "task_id": 2599,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 20,
+      "task_number": 13,
+      "task_id": 2618,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 1,
+      "task_number": 6,
+      "task_id": 2250,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 1,
+      "task_number": 13,
+      "task_id": 2257,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 6,
+      "task_id": 2269,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 13,
+      "task_id": 2276,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 2,
+      "task_number": 18,
+      "task_id": 2281,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 3,
+      "task_number": 13,
+      "task_id": 2295,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 4,
+      "task_number": 13,
+      "task_id": 2314,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 7,
+      "task_number": 13,
+      "task_id": 2371,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 8,
+      "task_number": 13,
+      "task_id": 2390,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 9,
+      "task_number": 12,
+      "task_id": 2408,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 9,
+      "task_number": 15,
+      "task_id": 2411,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 10,
+      "task_number": 12,
+      "task_id": 2427,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 10,
+      "task_number": 15,
+      "task_id": 2430,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 21,
+      "task_number": 9,
+      "task_id": 2633,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 21,
+      "task_number": 13,
+      "task_id": 2637,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 22,
+      "task_number": 9,
+      "task_id": 2652,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 22,
+      "task_number": 13,
+      "task_id": 2656,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 24,
+      "task_number": 15,
+      "task_id": 2696,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 25,
+      "task_number": 13,
+      "task_id": 2713,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 26,
+      "task_number": 13,
+      "task_id": 2732,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 27,
+      "task_number": 6,
+      "task_id": 2744,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 27,
+      "task_number": 15,
+      "task_id": 2753,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 28,
+      "task_number": 6,
+      "task_id": 2763,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 28,
+      "task_number": 12,
+      "task_id": 2769,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 28,
+      "task_number": 15,
+      "task_id": 2772,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 29,
+      "task_number": 13,
+      "task_id": 2789,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 30,
+      "task_number": 13,
+      "task_id": 2808,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 31,
+      "task_number": 13,
+      "task_id": 2827,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 32,
+      "task_number": 13,
+      "task_id": 2846,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 33,
+      "task_number": 12,
+      "task_id": 2864,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 33,
+      "task_number": 13,
+      "task_id": 2865,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 34,
+      "task_number": 12,
+      "task_id": 2883,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 34,
+      "task_number": 13,
+      "task_id": 2884,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 35,
+      "task_number": 13,
+      "task_id": 2903,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2025,
+      "variant": 36,
+      "task_number": 13,
+      "task_id": 2922,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 11,
+      "task_number": 6,
+      "task_id": 1757,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 11,
+      "task_number": 13,
+      "task_id": 1764,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 12,
+      "task_number": 6,
+      "task_id": 1776,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 12,
+      "task_number": 13,
+      "task_id": 1783,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 12,
+      "task_number": 18,
+      "task_id": 1788,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 13,
+      "task_number": 13,
+      "task_id": 1802,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 14,
+      "task_number": 13,
+      "task_id": 1821,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 17,
+      "task_number": 13,
+      "task_id": 1878,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 18,
+      "task_number": 13,
+      "task_id": 1897,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 19,
+      "task_number": 12,
+      "task_id": 1915,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 19,
+      "task_number": 15,
+      "task_id": 1918,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 20,
+      "task_number": 12,
+      "task_id": 1934,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 20,
+      "task_number": 15,
+      "task_id": 1937,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 21,
+      "task_number": 13,
+      "task_id": 1954,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 22,
+      "task_number": 13,
+      "task_id": 1973,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 23,
+      "task_number": 12,
+      "task_id": 1991,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 23,
+      "task_number": 13,
+      "task_id": 1992,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 24,
+      "task_number": 12,
+      "task_id": 2010,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 24,
+      "task_number": 13,
+      "task_id": 2011,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 1,
+      "task_number": 13,
+      "task_id": 10,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 2,
+      "task_number": 13,
+      "task_id": 1593,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 25,
+      "task_number": 13,
+      "task_id": 2030,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 25,
+      "task_number": 18,
+      "task_id": 2035,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 26,
+      "task_number": 13,
+      "task_id": 2049,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 26,
+      "task_number": 18,
+      "task_id": 2054,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 27,
+      "task_number": 12,
+      "task_id": 2067,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 28,
+      "task_number": 12,
+      "task_id": 2086,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 12,
+      "task_id": 2105,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 29,
+      "task_number": 13,
+      "task_id": 2106,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 30,
+      "task_number": 13,
+      "task_id": 2125,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 31,
+      "task_number": 9,
+      "task_id": 2140,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 31,
+      "task_number": 13,
+      "task_id": 2144,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "info",
+      "category": "process_statements_unparsed",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 32,
+      "task_number": 9,
+      "task_id": 2159,
+      "json_path": null,
+      "message": "Упоминаются процессы, но не разобраны пункты «N) В процессе M»",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 32,
+      "task_number": 13,
+      "task_id": 2163,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 34,
+      "task_number": 15,
+      "task_id": 2203,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 35,
+      "task_number": 13,
+      "task_id": 2220,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 36,
+      "task_number": 13,
+      "task_id": 2239,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 6,
+      "task_number": 13,
+      "task_id": 1669,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 7,
+      "task_number": 7,
+      "task_id": 1682,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 7,
+      "task_number": 13,
+      "task_id": 1688,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 7,
+      "task_id": 1701,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 13,
+      "task_id": 1707,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 9,
+      "task_number": 13,
+      "task_id": 1726,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    },
+    {
+      "severity": "warning",
+      "category": "broken_latex_command",
+      "source": "db",
+      "author": "yashchenko",
+      "year": 2026,
+      "variant": 10,
+      "task_number": 13,
+      "task_id": 1745,
+      "json_path": null,
+      "message": "Подозрительная LaTeX-команда без аргумента (\\frac/\\sqrt/…)",
+      "details": {}
+    }
+  ]
+}

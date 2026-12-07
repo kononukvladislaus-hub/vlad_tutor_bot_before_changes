@@ -1,0 +1,284 @@
+Отчёт проверки целостности задач сборников
+Время: 2026-08-09T11:15:48.897209+00:00
+
+  json_tasks: 2928
+  db_tasks: 2928
+  reference_keys: 1996
+  findings_total: 259
+  errors: 10
+  warnings: 137
+  infos: 112
+
+По категориям:
+  broken_latex_command: 100
+  process_statements_unparsed: 66
+  process_index_missing: 26
+  process_map: 23
+  glued_tokens: 23
+  process_index_vs_pdf_pattern: 9
+  answer_mismatch_vs_keys: 6
+  duplicate_conditions: 4
+  text_json_vs_db: 2
+
+=== Ошибки и предупреждения ===
+[error] duplicate_conditions | demidova 2025 v13 t22 | Одинаковые/почти одинаковые условия у заданий [22, 23, 24, 26]
+[error] duplicate_conditions | demidova 2025 v14 t23 | Одинаковые/почти одинаковые условия у заданий [23, 24, 26]
+[error] duplicate_conditions | demidova 2025 v15 t22 | Одинаковые/почти одинаковые условия у заданий [22, 23, 26]
+[error] duplicate_conditions | demidova 2026 v6 t21 | Одинаковые/почти одинаковые условия у заданий [21, 26]
+[error] answer_mismatch_vs_keys | demidova 2026 v28 t24 | Ответ json='1,9·10^5 кПа' ≠ ключ='1,9·10^5' (task_number=24)
+[error] answer_mismatch_vs_keys | demidova 2026 v28 t24 | Ответ db='1,9·10^5 кПа' ≠ ключ='1,9·10^5' (task_number=24)
+[error] answer_mismatch_vs_keys | yashchenko 2026 v4 t15 | Ответ json='$(-\\infty; -2); \\left[2 + \\dfrac{\\sqrt{2}}{4}; +\\infty\\right)$' ≠ ключ='$(-\\infty; -2); [2+\\dfrac{\\sqrt{2}}{4}; +\\infty)$' (task_number=15)
+[error] answer_mismatch_vs_keys | yashchenko 2026 v4 t15 | Ответ db='$(-\\infty; -2); \\left[2 + \\dfrac{\\sqrt{2}}{4}; +\\infty\\right)$' ≠ ключ='$(-\\infty; -2); [2+\\dfrac{\\sqrt{2}}{4}; +\\infty)$' (task_number=15)
+[error] answer_mismatch_vs_keys | yashchenko 2026 v4 t18 | Ответ json='$\\left(-3; \\dfrac{-5-\\sqrt{13}}{6}\\right) \\cup \\left(\\dfrac{-5+\\sqrt{13}}{6}; 0\\right)$' ≠ ключ='$(-3; \\dfrac{-5-\\sqrt{13}}{6}) \\cup (\\dfrac{-5+\\sqrt{13}}{6}; 0)$' (task_number=18)
+[error] answer_mismatch_vs_keys | yashchenko 2026 v4 t18 | Ответ db='$\\left(-3; \\dfrac{-5-\\sqrt{13}}{6}\\right) \\cup \\left(\\dfrac{-5+\\sqrt{13}}{6}; 0\\right)$' ≠ ключ='$(-3; \\dfrac{-5-\\sqrt{13}}{6}) \\cup (\\dfrac{-5+\\sqrt{13}}{6}; 0)$' (task_number=18)
+[warning] process_index_vs_pdf_pattern | demidova 2025 v2 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 1), (3, 2), (5, 2)]). Сверьте с оригиналом/видеоразбором.
+[warning] broken_latex_command | demidova 2025 v3 t17 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | demidova 2025 v4 t17 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] process_index_vs_pdf_pattern | demidova 2025 v6 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 2), (4, 1)]). Сверьте с оригиналом/видеоразбором.
+[warning] process_index_vs_pdf_pattern | demidova 2025 v7 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 1), (3, 2), (4, 2)]). Сверьте с оригиналом/видеоразбором.
+[warning] broken_latex_command | demidova 2025 v7 t16 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] process_index_vs_pdf_pattern | demidova 2025 v8 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.
+[warning] broken_latex_command | demidova 2025 v8 t16 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] process_index_missing | demidova 2025 v11 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v12 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v15 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v16 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v19 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v20 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v21 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v21 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v22 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v23 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v24 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v25 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v26 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v27 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v28 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v29 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2025 v30 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] text_json_vs_db | demidova 2026 v1 t2 | Текст условия в JSON и БД расходится
+[warning] process_index_vs_pdf_pattern | demidova 2026 v1 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.
+[warning] process_index_vs_pdf_pattern | demidova 2026 v2 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.
+[warning] process_index_missing | demidova 2026 v7 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2026 v8 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] text_json_vs_db | demidova 2026 v12 t6 | Текст условия в JSON и БД расходится
+[warning] process_index_missing | demidova 2026 v12 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] broken_latex_command | demidova 2026 v13 t17 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | demidova 2026 v13 t24 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | demidova 2026 v14 t17 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | demidova 2026 v14 t24 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] process_index_vs_pdf_pattern | demidova 2026 v16 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 2), (4, 1)]). Сверьте с оригиналом/видеоразбором.
+[warning] process_index_vs_pdf_pattern | demidova 2026 v17 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 1), (3, 2), (4, 2)]). Сверьте с оригиналом/видеоразбором.
+[warning] broken_latex_command | demidova 2026 v17 t16 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] process_index_vs_pdf_pattern | demidova 2026 v18 t9 | Индексы процессов в п.1–4 отличаются от типичного PDF-паттерна [(1, 2), (2, 1), (3, 1), (4, 2)] (сейчас [(1, 1), (2, 2), (3, 1), (4, 2)]). Сверьте с оригиналом/видеоразбором.
+[warning] broken_latex_command | demidova 2026 v18 t16 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] process_index_missing | demidova 2026 v21 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2026 v22 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2026 v25 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2026 v26 t18 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2026 v29 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] process_index_missing | demidova 2026 v30 t9 | Встречается «N) В процессе» без номера процесса (обрыв OCR/парсера)
+[warning] broken_latex_command | yashchenko 2025 v1 t6 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v1 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v2 t6 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v2 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v2 t18 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v3 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v4 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v7 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v8 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v9 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v9 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v10 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v10 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v11 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v12 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v13 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v13 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v14 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v14 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v15 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v15 t18 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v16 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v16 t18 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v17 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v18 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v19 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v19 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v20 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v21 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v22 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v24 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v25 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v26 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v27 t6 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v27 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v28 t6 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v28 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v28 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v29 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v30 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v31 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v32 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v33 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v33 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v34 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v34 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v35 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2025 v36 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v1 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v2 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v6 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v7 t7 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v7 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v8 t7 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v8 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v9 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v10 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v11 t6 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v11 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v12 t6 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v12 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v12 t18 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v13 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v14 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v17 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v18 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v19 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v19 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v20 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v20 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v21 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v22 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v23 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v23 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v24 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v24 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v25 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v25 t18 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v26 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v26 t18 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v27 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v28 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v29 t12 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v29 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v30 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v31 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v32 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v34 t15 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v35 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[warning] broken_latex_command | yashchenko 2026 v36 t13 | Подозрительная LaTeX-команда без аргумента (\frac/\sqrt/…)
+[info] process_statements_unparsed | demidova 2025 v2 t4 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] glued_tokens | demidova 2025 v2 t5 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v2 t6 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v2 t17 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v2 t21 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v2 t23 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v2 t24 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v2 t25 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v2 t26 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] process_statements_unparsed | demidova 2025 v3 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v4 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v5 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] glued_tokens | demidova 2025 v5 t26 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v6 t2 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] process_statements_unparsed | demidova 2025 v6 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] glued_tokens | demidova 2025 v6 t22 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] process_statements_unparsed | demidova 2025 v7 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v8 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v9 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v10 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v11 t5 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v11 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v12 t5 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v12 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] glued_tokens | demidova 2025 v13 t21 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v13 t25 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v14 t21 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v14 t22 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v14 t25 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] process_statements_unparsed | demidova 2025 v15 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] glued_tokens | demidova 2025 v15 t21 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v15 t24 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2025 v15 t25 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] process_statements_unparsed | demidova 2025 v16 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v17 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v18 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v19 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v20 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v21 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v21 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v22 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v23 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v24 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v25 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v26 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v27 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v28 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v29 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v30 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2025 v30 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v1 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v2 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v3 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v3 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v4 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v4 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v7 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v7 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v7 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v8 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v8 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v8 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v12 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v13 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v14 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v15 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v16 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v17 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v18 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v19 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v20 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v21 t5 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v21 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v22 t5 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v22 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v25 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v26 t18 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v27 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | demidova 2026 v28 t14 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] glued_tokens | demidova 2026 v29 t6 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] process_statements_unparsed | demidova 2026 v29 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] glued_tokens | demidova 2026 v29 t10 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2026 v29 t15 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] glued_tokens | demidova 2026 v29 t17 | Возможно склеенные токены (кириллица/латиница или регистр)
+[info] process_statements_unparsed | demidova 2026 v30 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | yashchenko 2025 v21 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | yashchenko 2025 v22 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | yashchenko 2026 v31 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+[info] process_statements_unparsed | yashchenko 2026 v32 t9 | Упоминаются процессы, но не разобраны пункты «N) В процессе M»
+
+=== Карты процессов (info) ===
+[info] process_map | demidova 2025 v1 t9 | Карта пунктов→процессов: [(1, 2), (2, 1), (3, 1), (4, 2)]
+[info] process_map | demidova 2025 v13 t9 | Карта пунктов→процессов: [(3, 2)]
+[info] process_map | demidova 2025 v14 t9 | Карта пунктов→процессов: [(3, 2)]
+[info] process_map | demidova 2025 v15 t9 | Карта пунктов→процессов: [(1, 1), (3, 2)]
+[info] process_map | demidova 2025 v16 t9 | Карта пунктов→процессов: [(1, 1), (3, 2)]
+[info] process_map | demidova 2025 v2 t9 | Карта пунктов→процессов: [(1, 1), (2, 1), (3, 2), (5, 2)]
+[info] process_map | demidova 2025 v5 t9 | Карта пунктов→процессов: [(1, 2), (2, 1), (3, 2), (4, 1)]
+[info] process_map | demidova 2025 v6 t9 | Карта пунктов→процессов: [(1, 1), (2, 2), (3, 2), (4, 1)]
+[info] process_map | demidova 2025 v7 t9 | Карта пунктов→процессов: [(1, 1), (2, 1), (3, 2), (4, 2)]
+[info] process_map | demidova 2025 v8 t9 | Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2)]
+[info] process_map | demidova 2026 v1 t9 | Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2), (5, 2)]
+[info] process_map | demidova 2026 v11 t9 | Карта пунктов→процессов: [(1, 2), (2, 1), (3, 1), (4, 2)]
+[info] process_map | demidova 2026 v15 t9 | Карта пунктов→процессов: [(1, 2), (2, 1), (3, 2), (4, 1)]
+[info] process_map | demidova 2026 v16 t9 | Карта пунктов→процессов: [(1, 1), (2, 2), (3, 2), (4, 1)]
+[info] process_map | demidova 2026 v17 t9 | Карта пунктов→процессов: [(1, 1), (2, 1), (3, 2), (4, 2)]
+[info] process_map | demidova 2026 v18 t9 | Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2)]
+[info] process_map | demidova 2026 v23 t9 | Карта пунктов→процессов: [(3, 2)]
+[info] process_map | demidova 2026 v24 t9 | Карта пунктов→процессов: [(3, 2)]
+[info] process_map | demidova 2026 v25 t9 | Карта пунктов→процессов: [(1, 1), (3, 2)]
+[info] process_map | demidova 2026 v26 t9 | Карта пунктов→процессов: [(1, 1), (3, 2)]
+[info] process_map | demidova 2026 v2 t9 | Карта пунктов→процессов: [(1, 1), (2, 2), (3, 1), (4, 2), (5, 2)]
+[info] process_map | demidova 2026 v3 t9 | Карта пунктов→процессов: [(2, 3), (5, 4)]
+[info] process_map | demidova 2026 v4 t9 | Карта пунктов→процессов: [(2, 3), (5, 4)]

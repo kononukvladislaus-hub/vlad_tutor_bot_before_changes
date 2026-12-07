@@ -1,0 +1,337 @@
+{
+  "generated_at": "2026-08-09T11:57:35.659597+00:00",
+  "hits_total": 8,
+  "hits": [
+    {
+      "source": "db_book",
+      "solution_id": 49,
+      "task_id": 2000000811,
+      "book_task_id": 811,
+      "author": "demidova",
+      "year": 2025,
+      "variant": 1,
+      "task_number": 25,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [
+        "однако ключ требует"
+      ],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение задачи №25 (вариант 1, сборник Демидовой) ### Анализ условия **Дано:** - До замыкания ключа $K$ вольтметр $V$ показывает $U_1 = 9$ В (цепь…",
+      "reason": "solution_answer_mismatch: ИИ='$r = 16{,}5$ Ом (при условии, что резисторы $6$ Ом и $6$ Ом соединены параллельно, а $3$ Ом — последовательно с ними).' ≠ ключ='1,3 Ом'; self_consistency_markers: однако ключ требует"
+    },
+    {
+      "source": "db_book",
+      "solution_id": 48,
+      "task_id": 2000000812,
+      "book_task_id": 812,
+      "author": "demidova",
+      "year": 2025,
+      "variant": 1,
+      "task_number": 26,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [
+        "расчёт даёт $M = -0{,}15$ кг, однако ключ",
+        "однако ключ требует",
+        "Расчёт дал $M = -0{,}15$ кг, что **не согласу"
+      ],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение задачи №26 (вариант 1) ### Обоснование применимости законов Задачу решаем в инерциальной системе отсчёта, связанной с Землёй. Тележка и гр…",
+      "reason": "solution_answer_mismatch: ИИ='задачнеимеетфизическикорректногорешенияприданныхусловиях(получаетсяотрицательнаямасстележки),' ≠ ключ='0,85 кг'; self_consistency_markers: расчёт даёт $M = -0{,}15$ кг, однако ключ, однако ключ требует, Расчёт дал $M = -0{,}15$ кг, что **не согласу"
+    },
+    {
+      "source": "db_book",
+      "solution_id": 46,
+      "task_id": 2000000968,
+      "book_task_id": 968,
+      "author": "demidova",
+      "year": 2025,
+      "variant": 7,
+      "task_number": 26,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [
+        "расчёт даёт $F = 0{,}65$ Н, однако ключ",
+        "однако ключ требует"
+      ],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение ### Идея решения Система состоит из двух тел: доски и бруска, связанных нитью через блок. При приложении силы $F$ к бруску он начинает дви…",
+      "reason": "self_consistency_markers: расчёт даёт $F = 0{,}65$ Н, однако ключ, однако ключ требует"
+    },
+    {
+      "source": "db_book",
+      "solution_id": 9,
+      "task_id": 2000000189,
+      "book_task_id": 189,
+      "author": "demidova",
+      "year": 2026,
+      "variant": 7,
+      "task_number": 26,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [
+        "Расчёт дал $R = 1{,}3$ м, что **не согласу"
+      ],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Обоснование применимости законов** 1. **Закон сохранения импульса** применим для системы «пуля + тело», так как время удара мало, а внеш…",
+      "reason": "solution_answer_mismatch: ИИ='$R = 1{,}3$' ≠ ключ='2 м/с'; self_consistency_markers: Расчёт дал $R = 1{,}3$ м, что **не согласу"
+    },
+    {
+      "source": "db_book",
+      "solution_id": 5,
+      "task_id": 2000000214,
+      "book_task_id": 214,
+      "author": "demidova",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 25,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Идея задачи.** Тело движется по окружности в вертикальной плоскости в однородном магнитном поле. На него действуют сила тяжести $m\\vec{g…",
+      "reason": "solution_answer_mismatch: ИИ='$$B = \\\\frac{m(5gl - v_0^2)}{q l \\\\sqrt{v_0^2 - 4gl}}$$' ≠ ключ='0,2 м/с'"
+    },
+    {
+      "source": "db_book",
+      "solution_id": 4,
+      "task_id": 2000000215,
+      "book_task_id": 215,
+      "author": "demidova",
+      "year": 2026,
+      "variant": 8,
+      "task_number": 26,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение ### 1. Обоснование применимости законов 1. **Удар пули о тело** — абсолютно неупругий удар. Так как время удара мало, смещением тела за вр…",
+      "reason": "solution_answer_mismatch: ИИ='08' ≠ ключ='0,5 м/с'"
+    },
+    {
+      "source": "db_book",
+      "solution_id": 57,
+      "task_id": 2000000548,
+      "book_task_id": 548,
+      "author": "demidova",
+      "year": 2026,
+      "variant": 21,
+      "task_number": 21,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Дано:** - Конденсатор зарядили и отключили от источника. - Расстояние между пластинами уменьшили в $n = 1{,}5$ раза. ### 1. Идея решения…",
+      "reason": "solution_answer_mismatch: ИИ='15' ≠ ключ='1,5 раз'"
+    },
+    {
+      "source": "db_book",
+      "solution_id": 62,
+      "task_id": 2000000733,
+      "book_task_id": 733,
+      "author": "demidova",
+      "year": 2026,
+      "variant": 28,
+      "task_number": 24,
+      "subject": "physics",
+      "json_path": null,
+      "json_pointer": null,
+      "markers": [],
+      "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Идея задачи.** В сосуде находится влажный воздух — смесь сухого воздуха и водяного пара. Давление влажного воздуха по закону Дальтона ра…",
+      "reason": "solution_answer_mismatch: ИИ='$1{,}9 \\\\cdot 10^5$' ≠ ключ='1,9·10^5 кПа'"
+    }
+  ],
+  "results": [
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 49,
+        "task_id": 2000000811,
+        "book_task_id": 811,
+        "author": "demidova",
+        "year": 2025,
+        "variant": 1,
+        "task_number": 25,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [
+          "однако ключ требует"
+        ],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение задачи №25 (вариант 1, сборник Демидовой) ### Анализ условия **Дано:** - До замыкания ключа $K$ вольтметр $V$ показывает $U_1 = 9$ В (цепь…",
+        "reason": "solution_answer_mismatch: ИИ='$r = 16{,}5$ Ом (при условии, что резисторы $6$ Ом и $6$ Ом соединены параллельно, а $3$ Ом — последовательно с ними).' ≠ ключ='1,3 Ом'; self_consistency_markers: однако ключ требует"
+      },
+      "status": "ok",
+      "error": null,
+      "new_markers": [],
+      "regenerated_at": "2026-08-09T11:50:37.817383+00:00"
+    },
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 48,
+        "task_id": 2000000812,
+        "book_task_id": 812,
+        "author": "demidova",
+        "year": 2025,
+        "variant": 1,
+        "task_number": 26,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [
+          "расчёт даёт $M = -0{,}15$ кг, однако ключ",
+          "однако ключ требует",
+          "Расчёт дал $M = -0{,}15$ кг, что **не согласу"
+        ],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение задачи №26 (вариант 1) ### Обоснование применимости законов Задачу решаем в инерциальной системе отсчёта, связанной с Землёй. Тележка и гр…",
+        "reason": "solution_answer_mismatch: ИИ='задачнеимеетфизическикорректногорешенияприданныхусловиях(получаетсяотрицательнаямасстележки),' ≠ ключ='0,85 кг'; self_consistency_markers: расчёт даёт $M = -0{,}15$ кг, однако ключ, однако ключ требует, Расчёт дал $M = -0{,}15$ кг, что **не согласу"
+      },
+      "status": "ok",
+      "error": null,
+      "new_markers": [],
+      "regenerated_at": "2026-08-09T11:52:15.982878+00:00"
+    },
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 46,
+        "task_id": 2000000968,
+        "book_task_id": 968,
+        "author": "demidova",
+        "year": 2025,
+        "variant": 7,
+        "task_number": 26,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [
+          "расчёт даёт $F = 0{,}65$ Н, однако ключ",
+          "однако ключ требует"
+        ],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение ### Идея решения Система состоит из двух тел: доски и бруска, связанных нитью через блок. При приложении силы $F$ к бруску он начинает дви…",
+        "reason": "self_consistency_markers: расчёт даёт $F = 0{,}65$ Н, однако ключ, однако ключ требует"
+      },
+      "status": "ok",
+      "error": null,
+      "new_markers": [],
+      "regenerated_at": "2026-08-09T11:53:40.228210+00:00"
+    },
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 9,
+        "task_id": 2000000189,
+        "book_task_id": 189,
+        "author": "demidova",
+        "year": 2026,
+        "variant": 7,
+        "task_number": 26,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [
+          "Расчёт дал $R = 1{,}3$ м, что **не согласу"
+        ],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Обоснование применимости законов** 1. **Закон сохранения импульса** применим для системы «пуля + тело», так как время удара мало, а внеш…",
+        "reason": "solution_answer_mismatch: ИИ='$R = 1{,}3$' ≠ ключ='2 м/с'; self_consistency_markers: Расчёт дал $R = 1{,}3$ м, что **не согласу"
+      },
+      "status": "ok",
+      "error": null,
+      "new_markers": [],
+      "regenerated_at": "2026-08-09T11:54:13.194427+00:00"
+    },
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 5,
+        "task_id": 2000000214,
+        "book_task_id": 214,
+        "author": "demidova",
+        "year": 2026,
+        "variant": 8,
+        "task_number": 25,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Идея задачи.** Тело движется по окружности в вертикальной плоскости в однородном магнитном поле. На него действуют сила тяжести $m\\vec{g…",
+        "reason": "solution_answer_mismatch: ИИ='$$B = \\\\frac{m(5gl - v_0^2)}{q l \\\\sqrt{v_0^2 - 4gl}}$$' ≠ ключ='0,2 м/с'"
+      },
+      "status": "ok",
+      "error": null,
+      "new_markers": [],
+      "regenerated_at": "2026-08-09T11:54:31.827937+00:00"
+    },
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 4,
+        "task_id": 2000000215,
+        "book_task_id": 215,
+        "author": "demidova",
+        "year": 2026,
+        "variant": 8,
+        "task_number": 26,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение ### 1. Обоснование применимости законов 1. **Удар пули о тело** — абсолютно неупругий удар. Так как время удара мало, смещением тела за вр…",
+        "reason": "solution_answer_mismatch: ИИ='08' ≠ ключ='0,5 м/с'"
+      },
+      "status": "still_tainted",
+      "error": null,
+      "new_markers": [
+        "не согласуется с ожидаемым ответом",
+        "Расчёт дал $h = 0{,}8$ м, что не согласу"
+      ],
+      "regenerated_at": "2026-08-09T11:56:31.308905+00:00"
+    },
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 57,
+        "task_id": 2000000548,
+        "book_task_id": 548,
+        "author": "demidova",
+        "year": 2026,
+        "variant": 21,
+        "task_number": 21,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Дано:** - Конденсатор зарядили и отключили от источника. - Расстояние между пластинами уменьшили в $n = 1{,}5$ раза. ### 1. Идея решения…",
+        "reason": "solution_answer_mismatch: ИИ='15' ≠ ключ='1,5 раз'"
+      },
+      "status": "ok",
+      "error": null,
+      "new_markers": [],
+      "regenerated_at": "2026-08-09T11:56:48.432895+00:00"
+    },
+    {
+      "hit": {
+        "source": "db_book",
+        "solution_id": 62,
+        "task_id": 2000000733,
+        "book_task_id": 733,
+        "author": "demidova",
+        "year": 2026,
+        "variant": 28,
+        "task_number": 24,
+        "subject": "physics",
+        "json_path": null,
+        "json_pointer": null,
+        "markers": [],
+        "preview": "ℹ️ **Разбор решения задачи:** ## Решение **Идея задачи.** В сосуде находится влажный воздух — смесь сухого воздуха и водяного пара. Давление влажного воздуха по закону Дальтона ра…",
+        "reason": "solution_answer_mismatch: ИИ='$1{,}9 \\\\cdot 10^5$' ≠ ключ='1,9·10^5 кПа'"
+      },
+      "status": "ok",
+      "error": null,
+      "new_markers": [],
+      "regenerated_at": "2026-08-09T11:57:35.658805+00:00"
+    }
+  ]
+}

@@ -1,0 +1,1114 @@
+{
+  "10:23": {
+    "answer": "1 м/с^2",
+    "book_task_id": 1043,
+    "source": "manual",
+    "task": 23,
+    "variant": 10,
+    "verified_at": "2026-08-10T16:05:46.649755+00:00"
+  },
+  "10:24": {
+    "answer": "36 %",
+    "book_task_id": 1044,
+    "source": "manual",
+    "task": 24,
+    "variant": 10,
+    "verified_at": "2026-08-10T16:06:15.212772+00:00"
+  },
+  "10:25": {
+    "answer": "6 В",
+    "book_task_id": 1045,
+    "source": "manual",
+    "task": 25,
+    "variant": 10,
+    "verified_at": "2026-08-10T16:07:01.745258+00:00"
+  },
+  "10:26": {
+    "answer": "6 Н",
+    "book_task_id": 1046,
+    "source": "manual",
+    "task": 26,
+    "variant": 10,
+    "verified_at": "2026-08-10T16:07:56.980234+00:00"
+  },
+  "11:21": {
+    "answer": "1,5 раз",
+    "book_task_id": 1067,
+    "source": "manual",
+    "task": 21,
+    "variant": 11,
+    "verified_at": "2026-08-10T16:32:25.808777+00:00"
+  },
+  "11:22": {
+    "answer": "12 Н",
+    "book_task_id": 1068,
+    "source": "manual",
+    "task": 22,
+    "variant": 11,
+    "verified_at": "2026-08-10T16:08:55.931268+00:00"
+  },
+  "11:23": {
+    "answer": "0,28 кг",
+    "book_task_id": 1069,
+    "source": "manual",
+    "task": 23,
+    "variant": 11,
+    "verified_at": "2026-08-10T16:09:36.150818+00:00"
+  },
+  "11:24": {
+    "answer": "301 К",
+    "book_task_id": 1070,
+    "source": "manual",
+    "task": 24,
+    "variant": 11,
+    "verified_at": "2026-08-10T16:10:27.600785+00:00"
+  },
+  "11:25": {
+    "answer": "0,06 Ом",
+    "book_task_id": 1071,
+    "source": "manual",
+    "task": 25,
+    "variant": 11,
+    "verified_at": "2026-08-10T16:11:14.475837+00:00"
+  },
+  "11:26": {
+    "answer": "0,6 м",
+    "book_task_id": 1072,
+    "source": "manual",
+    "task": 26,
+    "variant": 11,
+    "verified_at": "2026-08-10T16:11:56.180447+00:00"
+  },
+  "12:22": {
+    "answer": "0,16",
+    "book_task_id": 1094,
+    "source": "manual",
+    "task": 22,
+    "variant": 12,
+    "verified_at": "2026-08-10T16:12:51.633071+00:00"
+  },
+  "12:24": {
+    "answer": "50 кДж",
+    "book_task_id": 1096,
+    "source": "manual",
+    "task": 24,
+    "variant": 12,
+    "verified_at": "2026-08-10T16:24:19.650692+00:00"
+  },
+  "12:25": {
+    "answer": "1,54 Н",
+    "book_task_id": 1097,
+    "source": "manual",
+    "task": 25,
+    "variant": 12,
+    "verified_at": "2026-08-10T16:14:19.535852+00:00"
+  },
+  "12:26": {
+    "answer": "10 кг",
+    "book_task_id": 1098,
+    "source": "manual",
+    "task": 26,
+    "variant": 12,
+    "verified_at": "2026-08-10T16:15:07.343640+00:00"
+  },
+  "13:24": {
+    "answer": "0,8  кг",
+    "book_task_id": 1122,
+    "source": "manual",
+    "task": 24,
+    "variant": 13,
+    "verified_at": "2026-08-10T16:17:46.616772+00:00"
+  },
+  "13:25": {
+    "answer": "1  м/c",
+    "book_task_id": 1123,
+    "source": "manual",
+    "task": 25,
+    "variant": 13,
+    "verified_at": "2026-08-10T16:17:38.554406+00:00"
+  },
+  "13:26": {
+    "answer": "4 м/с^2",
+    "book_task_id": 1124,
+    "source": "manual",
+    "task": 26,
+    "variant": 13,
+    "verified_at": "2026-08-10T16:19:01.211592+00:00"
+  },
+  "14:22": {
+    "answer": "630 г",
+    "book_task_id": 1146,
+    "source": "manual",
+    "task": 22,
+    "variant": 14,
+    "verified_at": "2026-08-10T16:26:18.420465+00:00"
+  },
+  "14:24": {
+    "answer": "1,1 см",
+    "book_task_id": 1148,
+    "source": "manual",
+    "task": 24,
+    "variant": 14,
+    "verified_at": "2026-08-10T16:26:55.378546+00:00"
+  },
+  "14:26": {
+    "answer": "2 м/с²",
+    "book_task_id": 1150,
+    "source": "manual",
+    "task": 26,
+    "variant": 14,
+    "verified_at": "2026-08-10T16:27:50.159916+00:00"
+  },
+  "15:24": {
+    "answer": "(Q-Mg(3h/2+5(H-h)/2))/(5p0(H-h)/2) м²",
+    "book_task_id": 1174,
+    "source": "manual",
+    "task": 24,
+    "variant": 15,
+    "verified_at": "2026-08-10T16:28:39.460976+00:00"
+  },
+  "15:26": {
+    "answer": "2,2 кг",
+    "book_task_id": 1176,
+    "source": "manual",
+    "task": 26,
+    "variant": 15,
+    "verified_at": "2026-08-10T16:31:01.828232+00:00"
+  },
+  "16:21": {
+    "answer": "2,5 раз",
+    "book_task_id": 1197,
+    "source": "manual",
+    "task": 21,
+    "variant": 16,
+    "verified_at": "2026-08-10T16:33:21.774826+00:00"
+  },
+  "16:22": {
+    "answer": "2 м/с",
+    "book_task_id": 1198,
+    "source": "manual",
+    "task": 22,
+    "variant": 16,
+    "verified_at": "2026-08-10T16:33:43.486127+00:00"
+  },
+  "16:23": {
+    "answer": "215 кг",
+    "book_task_id": 1199,
+    "source": "manual",
+    "task": 23,
+    "variant": 16,
+    "verified_at": "2026-08-10T16:34:00.131931+00:00"
+  },
+  "16:24": {
+    "answer": "(Q-(5/2)p0S(H-h))/(g(3h/2+5(H-h)/2)) кг",
+    "book_task_id": 1200,
+    "source": "manual",
+    "task": 24,
+    "variant": 16,
+    "verified_at": "2026-08-10T16:34:35.798020+00:00"
+  },
+  "16:25": {
+    "answer": "0,072 мм²",
+    "book_task_id": 1201,
+    "source": "manual",
+    "task": 25,
+    "variant": 16,
+    "verified_at": "2026-08-10T16:34:57.131955+00:00"
+  },
+  "16:26": {
+    "answer": "2 Н",
+    "book_task_id": 1202,
+    "source": "manual",
+    "task": 26,
+    "variant": 16,
+    "verified_at": "2026-08-10T16:36:05.070156+00:00"
+  },
+  "17:21": {
+    "answer": "отдаёт;получает",
+    "book_task_id": 1223,
+    "source": "manual",
+    "task": 21,
+    "variant": 17,
+    "verified_at": "2026-08-10T16:36:51.441207+00:00"
+  },
+  "17:22": {
+    "answer": "2,5 м/с²",
+    "book_task_id": 1224,
+    "source": "manual",
+    "task": 22,
+    "variant": 17,
+    "verified_at": "2026-08-10T16:37:13.447255+00:00"
+  },
+  "17:23": {
+    "answer": "-1·10^{-10} Кл",
+    "book_task_id": 1225,
+    "source": "manual",
+    "task": 23,
+    "variant": 17,
+    "verified_at": "2026-08-10T16:38:15.576456+00:00"
+  },
+  "17:24": {
+    "answer": "2,9 кг",
+    "book_task_id": 1226,
+    "source": "manual",
+    "task": 24,
+    "variant": 17,
+    "verified_at": "2026-08-10T16:38:21.072315+00:00"
+  },
+  "17:25": {
+    "answer": "2,5 А",
+    "book_task_id": 1227,
+    "source": "manual",
+    "task": 25,
+    "variant": 17,
+    "verified_at": "2026-08-10T16:38:38.407490+00:00"
+  },
+  "17:26": {
+    "answer": "45°",
+    "book_task_id": 1228,
+    "source": "manual",
+    "task": 26,
+    "variant": 17,
+    "verified_at": "2026-08-10T16:39:31.450012+00:00"
+  },
+  "18:21": {
+    "answer": "получает;получает",
+    "book_task_id": 1249,
+    "source": "manual",
+    "task": 21,
+    "variant": 18,
+    "verified_at": "2026-08-10T16:41:39.751434+00:00"
+  },
+  "18:22": {
+    "answer": "160 Н/м",
+    "book_task_id": 1250,
+    "source": "manual",
+    "task": 22,
+    "variant": 18,
+    "verified_at": "2026-08-10T16:41:55.075093+00:00"
+  },
+  "18:23": {
+    "answer": "4 Кл",
+    "book_task_id": 1251,
+    "source": "manual",
+    "task": 23,
+    "variant": 18,
+    "verified_at": "2026-08-10T16:42:36.209352+00:00"
+  },
+  "18:24": {
+    "answer": "1,9·10^5 кПа",
+    "book_task_id": 1252,
+    "source": "manual",
+    "task": 24,
+    "variant": 18,
+    "verified_at": "2026-08-10T16:42:56.585440+00:00"
+  },
+  "18:25": {
+    "answer": "1,9 Тл",
+    "book_task_id": 1253,
+    "source": "manual",
+    "task": 25,
+    "variant": 18,
+    "verified_at": "2026-08-10T16:43:15.790804+00:00"
+  },
+  "18:26": {
+    "answer": "0,29",
+    "book_task_id": 1254,
+    "source": "manual",
+    "task": 26,
+    "variant": 18,
+    "verified_at": "2026-08-10T16:44:18.891611+00:00"
+  },
+  "19:21": {
+    "answer": "схема линий напряжённости",
+    "book_task_id": 1275,
+    "source": "manual",
+    "task": 21,
+    "variant": 19,
+    "verified_at": "2026-08-10T16:45:24.915161+00:00"
+  },
+  "19:22": {
+    "answer": "2,4 кг",
+    "book_task_id": 1276,
+    "source": "manual",
+    "task": 22,
+    "variant": 19,
+    "verified_at": "2026-08-10T16:45:43.054831+00:00"
+  },
+  "19:23": {
+    "answer": "6",
+    "book_task_id": 1277,
+    "source": "manual",
+    "task": 23,
+    "variant": 19,
+    "verified_at": "2026-08-10T16:46:01.397958+00:00"
+  },
+  "19:24": {
+    "answer": "(2Q-5p0Sb)/(3bL+4b²) Н/м",
+    "book_task_id": 1278,
+    "source": "manual",
+    "task": 24,
+    "variant": 19,
+    "verified_at": "2026-08-10T16:46:42.577587+00:00"
+  },
+  "19:25": {
+    "answer": "10;20 Ом",
+    "book_task_id": 1279,
+    "source": "manual",
+    "task": 25,
+    "variant": 19,
+    "verified_at": "2026-08-10T16:47:25.187807+00:00"
+  },
+  "19:26": {
+    "answer": "250 Дж",
+    "book_task_id": 1280,
+    "source": "manual",
+    "task": 26,
+    "variant": 19,
+    "verified_at": "2026-08-10T16:47:46.263736+00:00"
+  },
+  "20:21": {
+    "answer": "схема линий напряжённости",
+    "book_task_id": 1301,
+    "source": "manual",
+    "task": 21,
+    "variant": 20,
+    "verified_at": "2026-08-10T16:48:32.041638+00:00"
+  },
+  "20:22": {
+    "answer": "2,5 кг",
+    "book_task_id": 1302,
+    "source": "manual",
+    "task": 22,
+    "variant": 20,
+    "verified_at": "2026-08-10T16:48:51.262842+00:00"
+  },
+  "20:23": {
+    "answer": "3",
+    "book_task_id": 1303,
+    "source": "manual",
+    "task": 23,
+    "variant": 20,
+    "verified_at": "2026-08-10T16:49:07.428410+00:00"
+  },
+  "20:24": {
+    "answer": "(2Q-3kbL-4kb²)/(5p₀b) м²",
+    "book_task_id": 1304,
+    "source": "manual",
+    "task": 24,
+    "variant": 20,
+    "verified_at": "2026-08-10T16:49:43.176533+00:00"
+  },
+  "20:25": {
+    "answer": "20;40 Ом",
+    "book_task_id": 1305,
+    "source": "manual",
+    "task": 25,
+    "variant": 20,
+    "verified_at": "2026-08-10T17:22:20.301224+00:00"
+  },
+  "20:26": {
+    "answer": "4,8 кг",
+    "book_task_id": 1306,
+    "source": "manual",
+    "task": 26,
+    "variant": 20,
+    "verified_at": "2026-08-10T16:50:59.906111+00:00"
+  },
+  "21:21": {
+    "answer": "уменьшатся",
+    "book_task_id": 1327,
+    "source": "manual",
+    "task": 21,
+    "variant": 21,
+    "verified_at": "2026-08-10T16:51:42.688517+00:00"
+  },
+  "21:22": {
+    "answer": "125 Дж",
+    "book_task_id": 1328,
+    "source": "manual",
+    "task": 22,
+    "variant": 21,
+    "verified_at": "2026-08-10T16:51:59.127112+00:00"
+  },
+  "21:23": {
+    "answer": "12 см",
+    "book_task_id": 1329,
+    "source": "manual",
+    "task": 23,
+    "variant": 21,
+    "verified_at": "2026-08-10T16:59:09.365707+00:00"
+  },
+  "21:24": {
+    "answer": "0,93 моль",
+    "book_task_id": 1330,
+    "source": "manual",
+    "task": 24,
+    "variant": 21,
+    "verified_at": "2026-08-10T16:53:33.166312+00:00"
+  },
+  "21:25": {
+    "answer": "0,01 Ом",
+    "book_task_id": 1331,
+    "source": "manual",
+    "task": 25,
+    "variant": 21,
+    "verified_at": "2026-08-10T16:53:39.083028+00:00"
+  },
+  "21:26": {
+    "answer": "0,8 м/с",
+    "book_task_id": 1332,
+    "source": "manual",
+    "task": 26,
+    "variant": 21,
+    "verified_at": "2026-08-10T16:54:17.488731+00:00"
+  },
+  "22:21": {
+    "answer": "увеличится",
+    "book_task_id": 1353,
+    "source": "manual",
+    "task": 21,
+    "variant": 22,
+    "verified_at": "2026-08-10T16:55:05.895588+00:00"
+  },
+  "22:22": {
+    "answer": "85 Дж",
+    "book_task_id": 1354,
+    "source": "manual",
+    "task": 22,
+    "variant": 22,
+    "verified_at": "2026-08-10T16:55:20.949695+00:00"
+  },
+  "22:23": {
+    "answer": "5 см",
+    "book_task_id": 1355,
+    "source": "manual",
+    "task": 23,
+    "variant": 22,
+    "verified_at": "2026-08-10T16:55:35.387104+00:00"
+  },
+  "22:24": {
+    "answer": "0,29 моль",
+    "book_task_id": 1356,
+    "source": "manual",
+    "task": 24,
+    "variant": 22,
+    "verified_at": "2026-08-10T16:56:22.865041+00:00"
+  },
+  "22:25": {
+    "answer": "10 мкФ",
+    "book_task_id": 1357,
+    "source": "manual",
+    "task": 25,
+    "variant": 22,
+    "verified_at": "2026-08-10T16:56:36.769732+00:00"
+  },
+  "22:26": {
+    "answer": "1,3 м/с",
+    "book_task_id": 1358,
+    "source": "manual",
+    "task": 26,
+    "variant": 22,
+    "verified_at": "2026-08-10T16:57:23.268622+00:00"
+  },
+  "23:21": {
+    "answer": "напряжение увеличится; сила тока уменьшится",
+    "book_task_id": 1379,
+    "source": "manual",
+    "task": 21,
+    "variant": 23,
+    "verified_at": "2026-08-10T16:59:27.791796+00:00"
+  },
+  "23:22": {
+    "answer": "0,15 м/с",
+    "book_task_id": 1380,
+    "source": "manual",
+    "task": 22,
+    "variant": 23,
+    "verified_at": "2026-08-10T16:59:35.706932+00:00"
+  },
+  "23:23": {
+    "answer": "15 °C",
+    "book_task_id": 1381,
+    "source": "manual",
+    "task": 23,
+    "variant": 23,
+    "verified_at": "2026-08-10T16:59:59.901978+00:00"
+  },
+  "23:24": {
+    "answer": "8,65 %",
+    "book_task_id": 1382,
+    "source": "manual",
+    "task": 24,
+    "variant": 23,
+    "verified_at": "2026-08-10T17:00:36.583238+00:00"
+  },
+  "23:25": {
+    "answer": "2 раз",
+    "book_task_id": 1383,
+    "source": "manual",
+    "task": 25,
+    "variant": 23,
+    "verified_at": "2026-08-10T17:00:51.772138+00:00"
+  },
+  "23:26": {
+    "answer": "0,7 м/с",
+    "book_task_id": 1384,
+    "source": "manual",
+    "task": 26,
+    "variant": 23,
+    "verified_at": "2026-08-10T17:01:29.439137+00:00"
+  },
+  "24:21": {
+    "answer": "напряжение уменьшится; сила тока увеличится",
+    "book_task_id": 1405,
+    "source": "manual",
+    "task": 21,
+    "variant": 24,
+    "verified_at": "2026-08-10T17:02:14.119926+00:00"
+  },
+  "24:22": {
+    "answer": "1 м/с",
+    "book_task_id": 1406,
+    "source": "manual",
+    "task": 22,
+    "variant": 24,
+    "verified_at": "2026-08-10T17:02:28.831529+00:00"
+  },
+  "24:23": {
+    "answer": "0,55 кг",
+    "book_task_id": 1407,
+    "source": "manual",
+    "task": 23,
+    "variant": 24,
+    "verified_at": "2026-08-10T17:02:42.638383+00:00"
+  },
+  "24:24": {
+    "answer": "27,6 %",
+    "book_task_id": 1408,
+    "source": "manual",
+    "task": 24,
+    "variant": 24,
+    "verified_at": "2026-08-10T17:02:56.814779+00:00"
+  },
+  "24:25": {
+    "answer": "√2 раз",
+    "book_task_id": 1409,
+    "source": "manual",
+    "task": 25,
+    "variant": 24,
+    "verified_at": "2026-08-10T17:03:35.463230+00:00"
+  },
+  "24:26": {
+    "answer": "0,92 с",
+    "book_task_id": 1410,
+    "source": "manual",
+    "task": 26,
+    "variant": 24,
+    "verified_at": "2026-08-10T17:03:51.070157+00:00"
+  },
+  "25:21": {
+    "answer": "колебания гильзы между пластинами",
+    "book_task_id": 1431,
+    "source": "manual",
+    "task": 21,
+    "variant": 25,
+    "verified_at": "2026-08-10T17:04:29.699838+00:00"
+  },
+  "25:22": {
+    "answer": "3,6 м/с",
+    "book_task_id": 1432,
+    "source": "manual",
+    "task": 22,
+    "variant": 25,
+    "verified_at": "2026-08-10T17:04:43.413318+00:00"
+  },
+  "25:23": {
+    "answer": "0,15 дптр",
+    "book_task_id": 1433,
+    "source": "manual",
+    "task": 23,
+    "variant": 25,
+    "verified_at": "2026-08-10T17:04:56.985593+00:00"
+  },
+  "25:24": {
+    "answer": "68 %",
+    "book_task_id": 1434,
+    "source": "manual",
+    "task": 24,
+    "variant": 25,
+    "verified_at": "2026-08-10T17:05:25.532426+00:00"
+  },
+  "25:25": {
+    "answer": "125 Вт",
+    "book_task_id": 1435,
+    "source": "manual",
+    "task": 25,
+    "variant": 25,
+    "verified_at": "2026-08-10T17:05:37.818214+00:00"
+  },
+  "25:26": {
+    "answer": "0,13 м",
+    "book_task_id": 1436,
+    "source": "manual",
+    "task": 26,
+    "variant": 25,
+    "verified_at": "2026-08-10T17:06:10.627076+00:00"
+  },
+  "26:21": {
+    "answer": "колебания гильзы между пластинами",
+    "book_task_id": 1457,
+    "source": "manual",
+    "task": 21,
+    "variant": 26,
+    "verified_at": "2026-08-10T17:07:33.727861+00:00"
+  },
+  "26:22": {
+    "answer": "1,5 м/с",
+    "book_task_id": 1458,
+    "source": "manual",
+    "task": 22,
+    "variant": 26,
+    "verified_at": "2026-08-10T17:07:51.036588+00:00"
+  },
+  "26:23": {
+    "answer": "1 дптр",
+    "book_task_id": 1459,
+    "source": "manual",
+    "task": 23,
+    "variant": 26,
+    "verified_at": "2026-08-10T17:08:04.214149+00:00"
+  },
+  "26:24": {
+    "answer": "72 %",
+    "book_task_id": 1460,
+    "source": "manual",
+    "task": 24,
+    "variant": 26,
+    "verified_at": "2026-08-10T17:08:36.445376+00:00"
+  },
+  "26:25": {
+    "answer": "91 %",
+    "book_task_id": 1461,
+    "source": "manual",
+    "task": 25,
+    "variant": 26,
+    "verified_at": "2026-08-10T17:08:50.814013+00:00"
+  },
+  "26:26": {
+    "answer": "60 Н/м",
+    "book_task_id": 1462,
+    "source": "manual",
+    "task": 26,
+    "variant": 26,
+    "verified_at": "2026-08-10T17:09:23.205130+00:00"
+  },
+  "27:21": {
+    "answer": "период уменьшится",
+    "book_task_id": 1483,
+    "source": "manual",
+    "task": 21,
+    "variant": 27,
+    "verified_at": "2026-08-10T17:10:03.432954+00:00"
+  },
+  "27:22": {
+    "answer": "8 м/с",
+    "book_task_id": 1484,
+    "source": "manual",
+    "task": 22,
+    "variant": 27,
+    "verified_at": "2026-08-10T17:10:19.418511+00:00"
+  },
+  "27:23": {
+    "answer": "20 кПа",
+    "book_task_id": 1485,
+    "source": "manual",
+    "task": 23,
+    "variant": 27,
+    "verified_at": "2026-08-10T17:10:37.464909+00:00"
+  },
+  "27:24": {
+    "answer": "5 кг",
+    "book_task_id": 1486,
+    "source": "manual",
+    "task": 24,
+    "variant": 27,
+    "verified_at": "2026-08-10T17:11:11.834476+00:00"
+  },
+  "27:25": {
+    "answer": "0,1 Тл",
+    "book_task_id": 1487,
+    "source": "manual",
+    "task": 25,
+    "variant": 27,
+    "verified_at": "2026-08-10T17:11:26.176425+00:00"
+  },
+  "27:26": {
+    "answer": "68,3 см",
+    "book_task_id": 1488,
+    "source": "manual",
+    "task": 26,
+    "variant": 27,
+    "verified_at": "2026-08-10T17:12:05.720303+00:00"
+  },
+  "28:21": {
+    "answer": "частота увеличится",
+    "book_task_id": 1509,
+    "source": "manual",
+    "task": 21,
+    "variant": 28,
+    "verified_at": "2026-08-10T17:12:59.660500+00:00"
+  },
+  "28:22": {
+    "answer": "200 м/с",
+    "book_task_id": 1510,
+    "source": "manual",
+    "task": 22,
+    "variant": 28,
+    "verified_at": "2026-08-10T17:13:12.864994+00:00"
+  },
+  "28:23": {
+    "answer": "0,2 м³",
+    "book_task_id": 1511,
+    "source": "manual",
+    "task": 23,
+    "variant": 28,
+    "verified_at": "2026-08-10T17:13:28.432278+00:00"
+  },
+  "28:24": {
+    "answer": "18 кПа",
+    "book_task_id": 1512,
+    "source": "manual",
+    "task": 24,
+    "variant": 28,
+    "verified_at": "2026-08-10T17:14:16.061106+00:00"
+  },
+  "28:25": {
+    "answer": "0,15 м",
+    "book_task_id": 1513,
+    "source": "manual",
+    "task": 25,
+    "variant": 28,
+    "verified_at": "2026-08-10T17:14:30.527597+00:00"
+  },
+  "28:26": {
+    "answer": "130 кг",
+    "book_task_id": 1514,
+    "source": "manual",
+    "task": 26,
+    "variant": 28,
+    "verified_at": "2026-08-10T17:15:02.370738+00:00"
+  },
+  "29:21": {
+    "answer": "отклонение вправо",
+    "book_task_id": 1535,
+    "source": "manual",
+    "task": 21,
+    "variant": 29,
+    "verified_at": "2026-08-10T17:15:37.813968+00:00"
+  },
+  "29:22": {
+    "answer": "15 м/с",
+    "book_task_id": 1536,
+    "source": "manual",
+    "task": 22,
+    "variant": 29,
+    "verified_at": "2026-08-10T17:15:51.797840+00:00"
+  },
+  "29:23": {
+    "answer": "0,05 Дж/(кг·°C)",
+    "book_task_id": 1537,
+    "source": "manual",
+    "task": 23,
+    "variant": 29,
+    "verified_at": "2026-08-10T17:16:05.900166+00:00"
+  },
+  "29:24": {
+    "answer": "709 %",
+    "book_task_id": 1538,
+    "source": "manual",
+    "task": 24,
+    "variant": 29,
+    "verified_at": "2026-08-10T17:17:27.760058+00:00"
+  },
+  "29:25": {
+    "answer": "32 А",
+    "book_task_id": 1539,
+    "source": "manual",
+    "task": 25,
+    "variant": 29,
+    "verified_at": "2026-08-10T17:17:42.372729+00:00"
+  },
+  "29:26": {
+    "answer": "4 кг",
+    "book_task_id": 1540,
+    "source": "manual",
+    "task": 26,
+    "variant": 29,
+    "verified_at": "2026-08-10T17:18:14.668800+00:00"
+  },
+  "30:21": {
+    "answer": "отклонение влево",
+    "book_task_id": 1561,
+    "source": "manual",
+    "task": 21,
+    "variant": 30,
+    "verified_at": "2026-08-10T17:19:01.425194+00:00"
+  },
+  "30:22": {
+    "answer": "4 м/с",
+    "book_task_id": 1562,
+    "source": "manual",
+    "task": 22,
+    "variant": 30,
+    "verified_at": "2026-08-10T17:19:14.380414+00:00"
+  },
+  "30:23": {
+    "answer": "500 Дж/(кг·°C)",
+    "book_task_id": 1563,
+    "source": "manual",
+    "task": 23,
+    "variant": 30,
+    "verified_at": "2026-08-10T17:19:29.132135+00:00"
+  },
+  "30:24": {
+    "answer": "709 %",
+    "book_task_id": 1564,
+    "source": "manual",
+    "task": 24,
+    "variant": 30,
+    "verified_at": "2026-08-10T17:19:46.671883+00:00"
+  },
+  "30:25": {
+    "answer": "18 А",
+    "book_task_id": 1565,
+    "source": "manual",
+    "task": 25,
+    "variant": 30,
+    "verified_at": "2026-08-10T17:20:25.090344+00:00"
+  },
+  "30:26": {
+    "answer": "25 кг",
+    "book_task_id": 1566,
+    "source": "manual",
+    "task": 26,
+    "variant": 30,
+    "verified_at": "2026-08-10T17:20:39.871627+00:00"
+  },
+  "3:22": {
+    "answer": "850 кг/м³",
+    "book_task_id": 860,
+    "source": "manual",
+    "task": 22,
+    "variant": 3,
+    "verified_at": "2026-08-10T15:37:33.429758+00:00"
+  },
+  "3:23": {
+    "answer": "570 Вт",
+    "book_task_id": 861,
+    "source": "manual",
+    "task": 23,
+    "variant": 3,
+    "verified_at": "2026-08-10T15:37:33.436153+00:00"
+  },
+  "3:24": {
+    "answer": "2",
+    "book_task_id": 862,
+    "source": "manual",
+    "task": 24,
+    "variant": 3,
+    "verified_at": "2026-08-10T15:37:33.444261+00:00"
+  },
+  "3:25": {
+    "answer": "R1 = 4 Ом, R2 = 9 Ом",
+    "book_task_id": 863,
+    "source": "manual",
+    "task": 25,
+    "variant": 3,
+    "verified_at": "2026-08-10T15:37:33.451462+00:00"
+  },
+  "4:23": {
+    "answer": "15 мин",
+    "book_task_id": 887,
+    "source": "manual",
+    "task": 23,
+    "variant": 4,
+    "verified_at": "2026-08-10T15:37:33.457366+00:00"
+  },
+  "4:24": {
+    "answer": "30%",
+    "book_task_id": 888,
+    "source": "manual",
+    "task": 24,
+    "variant": 4,
+    "verified_at": "2026-08-10T15:37:33.463973+00:00"
+  },
+  "4:25": {
+    "answer": "R1 = 20 Ом, R2 = 10 Ом",
+    "book_task_id": 889,
+    "source": "manual",
+    "task": 25,
+    "variant": 4,
+    "verified_at": "2026-08-10T15:37:33.471117+00:00"
+  },
+  "4:26": {
+    "answer": "0,2",
+    "book_task_id": 890,
+    "source": "manual",
+    "task": 26,
+    "variant": 4,
+    "verified_at": "2026-08-10T15:39:09.533869+00:00"
+  },
+  "5:22": {
+    "answer": "0,1 Н",
+    "book_task_id": 912,
+    "source": "manual",
+    "task": 22,
+    "variant": 5,
+    "verified_at": "2026-08-10T15:40:54.284290+00:00"
+  },
+  "5:23": {
+    "answer": "71 C",
+    "book_task_id": 913,
+    "source": "manual",
+    "task": 23,
+    "variant": 5,
+    "verified_at": "2026-08-10T15:42:13.446129+00:00"
+  },
+  "5:24": {
+    "answer": "21 кДж",
+    "book_task_id": 914,
+    "source": "manual",
+    "task": 24,
+    "variant": 5,
+    "verified_at": "2026-08-10T15:44:28.632609+00:00"
+  },
+  "5:25": {
+    "answer": "4 В",
+    "book_task_id": 915,
+    "source": "manual",
+    "task": 25,
+    "variant": 5,
+    "verified_at": "2026-08-10T15:45:38.442078+00:00"
+  },
+  "5:26": {
+    "answer": "0,9 c",
+    "book_task_id": 916,
+    "source": "manual",
+    "task": 26,
+    "variant": 5,
+    "verified_at": "2026-08-10T15:46:28.546247+00:00"
+  },
+  "6:23": {
+    "answer": "120 г",
+    "book_task_id": 939,
+    "source": "manual",
+    "task": 23,
+    "variant": 6,
+    "verified_at": "2026-08-10T15:48:57.512482+00:00"
+  },
+  "6:24": {
+    "answer": "14 кДж",
+    "book_task_id": 940,
+    "source": "manual",
+    "task": 24,
+    "variant": 6,
+    "verified_at": "2026-08-10T15:50:19.641309+00:00"
+  },
+  "6:25": {
+    "answer": "50 В",
+    "book_task_id": 941,
+    "source": "manual",
+    "task": 25,
+    "variant": 6,
+    "verified_at": "2026-08-10T15:51:00.925248+00:00"
+  },
+  "6:26": {
+    "answer": "= \\frac{2g\\tau}{\\sqrt{3}\\sin\\alpha}.$",
+    "book_task_id": 942,
+    "source": "manual",
+    "task": 26,
+    "variant": 6,
+    "verified_at": "2026-08-10T15:52:44.439808+00:00"
+  },
+  "7:22": {
+    "answer": "5 м/с",
+    "book_task_id": 964,
+    "source": "manual",
+    "task": 22,
+    "variant": 7,
+    "verified_at": "2026-08-10T15:54:10.741220+00:00"
+  },
+  "7:23": {
+    "answer": "8*10^(-19) Кл",
+    "book_task_id": 965,
+    "source": "manual",
+    "task": 23,
+    "variant": 7,
+    "verified_at": "2026-08-10T15:55:02.286464+00:00"
+  },
+  "7:24": {
+    "answer": "m = \\frac{Sp_0(1 - \\varphi)}{og}",
+    "book_task_id": 966,
+    "source": "manual",
+    "task": 24,
+    "variant": 7,
+    "verified_at": "2026-08-10T15:56:26.858286+00:00"
+  },
+  "7:25": {
+    "answer": "1 мкФ",
+    "book_task_id": 967,
+    "source": "manual",
+    "task": 25,
+    "variant": 7,
+    "verified_at": "2026-08-10T15:57:22.999030+00:00"
+  },
+  "7:26": {
+    "answer": "1,35 Н",
+    "book_task_id": 968,
+    "source": "manual",
+    "task": 26,
+    "variant": 7,
+    "verified_at": "2026-08-10T15:58:39.526335+00:00"
+  },
+  "8:22": {
+    "answer": "1000 м",
+    "book_task_id": 990,
+    "source": "manual",
+    "task": 22,
+    "variant": 8,
+    "verified_at": "2026-08-10T16:00:37.386271+00:00"
+  },
+  "8:24": {
+    "answer": "\\varphi = \\frac{Sp_0}{mg + Sp_0}.$",
+    "book_task_id": 992,
+    "source": "manual",
+    "task": 24,
+    "variant": 8,
+    "verified_at": "2026-08-10T16:01:39.697364+00:00"
+  },
+  "9:23": {
+    "answer": "5 мкФ",
+    "book_task_id": 1017,
+    "source": "manual",
+    "task": 23,
+    "variant": 9,
+    "verified_at": "2026-08-10T16:02:51.898439+00:00"
+  },
+  "9:25": {
+    "answer": "3,7 Вт",
+    "book_task_id": 1019,
+    "source": "manual",
+    "task": 25,
+    "variant": 9,
+    "verified_at": "2026-08-10T16:04:09.460276+00:00"
+  },
+  "9:26": {
+    "answer": "1,2 кг",
+    "book_task_id": 1020,
+    "source": "manual",
+    "task": 26,
+    "variant": 9,
+    "verified_at": "2026-08-10T16:04:49.294087+00:00"
+  }
+}
